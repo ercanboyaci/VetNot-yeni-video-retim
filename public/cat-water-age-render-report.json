@@ -1,0 +1,61 @@
+{
+  "videoId": "catWaterAge",
+  "title": "Kedilerde Su Tüketimi Yaşla Birlikte Nasıl Değişir?",
+  "mp4Path": "public/vet-not-kedilerde-su-tuketimi-yasla-nasil-degisir_v36.mp4",
+  "contactSheetPath": "public/cat-water-age-contact-sheet.png",
+  "resolution": "1080x1920",
+  "fps": 30,
+  "durationSec": 36.519125,
+  "totalFrames": 1096,
+  "playbackRate": 1,
+  "sizeMb": 6.83,
+  "loudness": {
+    "integratedLufs": -15,
+    "truePeakDbtp": -1.8,
+    "loudnessRangeLu": 2.4
+  },
+  "cues": [
+    {
+      "id": "W1_HOOK",
+      "start": 0,
+      "end": 2.68,
+      "text": "Kediniz eskisine göre daha mı çok su içiyor?"
+    },
+    {
+      "id": "W2_WARNING",
+      "start": 2.68,
+      "end": 6.51,
+      "text": "Aman dikkat! Bunu sadece yaşlandığı için yapıyor sanmayın."
+    },
+    {
+      "id": "W3_AGE_CHANGE",
+      "start": 6.51,
+      "end": 10.19,
+      "text": "Çünkü kedilerin su içme alışkanlıkları zamanla değişebilir."
+    },
+    {
+      "id": "W4_KIDNEY",
+      "start": 10.19,
+      "end": 15.53,
+      "text": "Ama özellikle yaşlı kedilerde fazla su içmek, böbrek sorunlarının habercisi olabilir."
+    },
+    {
+      "id": "W5_CLINICAL",
+      "start": 15.53,
+      "end": 22.3,
+      "text": "Üstelik sık sık tuvalete gidiyor, kilo veriyor ya da halsiz görünüyorsa, hiç vakit kaybetmeden veterinere danışın."
+    },
+    {
+      "id": "W6_QUESTION",
+      "start": 22.3,
+      "end": 29.84,
+      "text": "Peki, sizin minik dostunuz kaç yaşında? Suyu çok mu içiyor, yoksa su kabına pek uğramıyor mu? Yorumlarda buluşalım."
+    },
+    {
+      "id": "W7_SHARE_CTA",
+      "start": 29.84,
+      "end": 36.519125,
+      "text": "Bu bilgiyi kedisi olan arkadaşlarınızla paylaşmayı ve minik dostlarımız için Vet Not'u takip etmeyi unutmayın."
+    }
+  ]
+}

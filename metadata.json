@@ -1,0 +1,6 @@
+{
+  "name": "Vet Not Video Stüdyosu",
+  "description": "YouTube Shorts (9:16, 1080×1920 @ 30 FPS) veterinerlik bilim iletişimi video üretim stüdyosu — v3.6.4 standardı, Canvas 2D karakter motoru, kutusuz karaoke altyazı ve Türkçe seslendirme kalite kapısı.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

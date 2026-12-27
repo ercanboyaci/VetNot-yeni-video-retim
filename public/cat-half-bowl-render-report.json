@@ -1,0 +1,61 @@
+{
+  "videoId": "catHalfBowl",
+  "title": "Kediniz Neden Mamasının Yarısını Kapta Bırakıyor?",
+  "mp4Path": "public/vet-not-kediniz-neden-mamasinin-yarisini-kapta-birakiyor_v36.mp4",
+  "contactSheetPath": "public/cat-half-bowl-contact-sheet.png",
+  "resolution": "1080x1920",
+  "fps": 30,
+  "durationSec": 37.06775,
+  "totalFrames": 1112,
+  "playbackRate": 1,
+  "sizeMb": 7.15,
+  "loudness": {
+    "integratedLufs": -15,
+    "truePeakDbtp": -1.8,
+    "loudnessRangeLu": 2.2
+  },
+  "cues": [
+    {
+      "id": "B1_HOOK",
+      "start": 0,
+      "end": 3.35,
+      "text": "Kediniz mamasının ortasını yiyip kenarlarını mı bırakıyor?"
+    },
+    {
+      "id": "B2_MYTH",
+      "start": 3.35,
+      "end": 8.05,
+      "text": "Hemen şımarıklık yaptığını düşünmeyin. Çünkü sorun mama kabında olabilir."
+    },
+    {
+      "id": "B3_WHISKERS",
+      "start": 8.05,
+      "end": 14.21,
+      "text": "Kedilerin bıyıkları oldukça hassastır ve dar, derin kaplar bazı kedileri rahatsız edebilir."
+    },
+    {
+      "id": "B4_CENTER",
+      "start": 14.21,
+      "end": 19,
+      "text": "Bu yüzden minik dostunuz sadece ortadaki mamaları yemeyi tercih ediyor olabilir."
+    },
+    {
+      "id": "B5_SOLUTION",
+      "start": 19,
+      "end": 22.53,
+      "text": "Bir de geniş ve sığ bir tabak deneyin. Bakalım ne olacak."
+    },
+    {
+      "id": "B6_CLINICAL",
+      "start": 22.53,
+      "end": 32.27,
+      "text": "Ama dikkat! Kediniz hiç yemek yemiyorsa, kilo kaybediyorsa, ağzından salya akıyorsa veya halsiz görünüyorsa, mutlaka veterinere danışın."
+    },
+    {
+      "id": "B7_COMMENT_CTA",
+      "start": 32.27,
+      "end": 37.06775,
+      "text": "Peki, sizin kediniz de mamanın kenarlarını bırakıyor mu? Yorumlarda buluşalım."
+    }
+  ]
+}

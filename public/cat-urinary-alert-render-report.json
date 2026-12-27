@@ -1,0 +1,55 @@
+{
+  "videoId": "catUrinaryAlert",
+  "title": "Kediniz Kum Kabına Giriyor Ama İdrarını Yapamıyor mu? Dikkat!",
+  "mp4Path": "public/vet-not-kediniz-kum-kabina-giriyor-idrar-yapamiyor_v36.mp4",
+  "contactSheetPath": "public/cat-urinary-alert-contact-sheet.png",
+  "resolution": "1080x1920",
+  "fps": 30,
+  "durationSec": 29.570563,
+  "totalFrames": 887,
+  "playbackRate": 1,
+  "sizeMb": 5.6,
+  "loudness": {
+    "integratedLufs": -15,
+    "truePeakDbtp": -1.8,
+    "loudnessRangeLu": 2.5
+  },
+  "cues": [
+    {
+      "id": "U1_HOOK",
+      "start": 0,
+      "end": 3.32,
+      "text": "Kediniz kum kabına giriyor ama idrarını yapamıyor mu?"
+    },
+    {
+      "id": "U2_DANGER",
+      "start": 3.32,
+      "end": 6.76,
+      "text": "Sakın beklemeyin! Bu durum hayatını tehdit edebilir."
+    },
+    {
+      "id": "U3_ANATOMY",
+      "start": 6.76,
+      "end": 12.26,
+      "text": "Özellikle erkek kedilerde idrar kanalı tıkanabilir ve bu acil müdahale gerektirir."
+    },
+    {
+      "id": "U4_CLINICAL",
+      "start": 12.26,
+      "end": 20.37,
+      "text": "Kediniz kum kabında sürekli ıkınıyor, acıyla miyavlıyor, kusuyor veya halsiz görünüyorsa hemen veteriner hekime başvurun."
+    },
+    {
+      "id": "U5_URGENCY",
+      "start": 20.37,
+      "end": 24.12,
+      "text": "Unutmayın! İdrar tıkanıklığında her dakika önemlidir."
+    },
+    {
+      "id": "U6_SHARE_CTA",
+      "start": 24.12,
+      "end": 29.570563,
+      "text": "Bir kedinin hayatını kurtarabilecek bu bilgiyi mutlaka kedi sahibi arkadaşlarınıza gönderin."
+    }
+  ]
+}
